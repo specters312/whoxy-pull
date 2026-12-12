@@ -1,0 +1,10 @@
+{
+  "status": 1,
+  "domain_name": "example.test",
+  "domain_registered": "yes",
+  "domain_registrar": {"registrar_name": "Example Registrar"},
+  "create_date": "2020-02-03",
+  "update_date": "2025-02-03",
+  "expiry_date": "2035-02-03",
+  "registrant_contact": {"company_name": "Example Cooperative"}
+}

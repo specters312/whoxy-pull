@@ -1,0 +1,31 @@
+{
+  "status": 1,
+  "api_query": "whois_history",
+  "domain_name": "example.test",
+  "total_results": 3,
+  "total_pages": 1,
+  "current_results": 3,
+  "whois_records": [
+    {
+      "domain_name": "example.test",
+      "query_time": "2016-01-04 09:00:00",
+      "domain_registrar": {"registrar_name": "Original Registrar"},
+      "registrant_contact": {"company_name": "Original Company Inc."},
+      "create_date": "2016-01-01",
+      "expiry_date": "2017-01-01"
+    },
+    {
+      "domain_name": "example.test",
+      "query_time": "2022-07-19 10:30:00",
+      "domain_registrar": {"registrar_name": "Example Registrar"},
+      "registrant_contact": {"company_name": "Example Corporation"},
+      "expiry_date": "2024-01-01"
+    },
+    {
+      "domain_name": "example.test",
+      "query_time": "2024-11-08 18:45:00",
+      "domain_registrar": {"registrar_name": "Example Registrar"},
+      "expiry_date": "2026-01-01"
+    }
+  ]
+}

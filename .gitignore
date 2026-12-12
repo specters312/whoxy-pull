@@ -1,0 +1,23 @@
+# Local credentials, user input and lookup results
+.env
+.env.*
+*.key
+.whoxy/
+.whoxy-*.tmp
+portfolio.csv
+/records.json
+/.mcp.json
+whoxy_cache_*.json
+domains_*.txt
+whois_*.json
+
+# Python and local tooling
+.venv/
+__pycache__/
+*.py[cod]
+.coverage
+.coverage.*
+htmlcov/
+.ruff_cache/
+.pytest_cache/
+.DS_Store

@@ -1,0 +1,32 @@
+[
+  {
+    "status": 1,
+    "domain_name": "example.test",
+    "domain_registered": "yes",
+    "query_time": "2026-10-18 14:30:00",
+    "domain_registrar": {"registrar_name": "Example Registrar"},
+    "create_date": "2020-02-03",
+    "update_date": "2025-02-03",
+    "expiry_date": "2035-02-03",
+    "registrant_contact": {"company_name": "Example Cooperative"}
+  },
+  {
+    "status": 1,
+    "domain_name": "example.test",
+    "domain_registered": "yes",
+    "query_time": "2022-04-19 12:15:00",
+    "domain_registrar": {"registrar_name": "Original Registrar"},
+    "create_date": "2020-02-03",
+    "expiry_date": "2023-02-03",
+    "registrant_contact": {"company_name": "Prior Company"}
+  },
+  {
+    "status": 1,
+    "domain_name": "store.test",
+    "domain_registered": "yes",
+    "query_time": "2026-09-01 08:00:00",
+    "domain_registrar": {"registrar_name": "Store Registrar"},
+    "expiry_date": "2035-05-10",
+    "registrant_contact": {"company_name": "Example Cooperative"}
+  }
+]

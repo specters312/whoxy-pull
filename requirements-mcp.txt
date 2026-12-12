@@ -1,0 +1,2 @@
+# Optional. The terminal picker and JSON commands use the standard library.
+mcp==2.3.0
